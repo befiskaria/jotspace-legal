@@ -300,7 +300,7 @@
 	<li><strong>Camera and QR codes.</strong> The camera is used only when You tap a QR scan button. It reads a QR code on Your Device; the camera feed is not recorded, stored, or sent anywhere. You can always enter the code or paste the link by hand.</li>
 </ul>
 
-<p><strong>Locked song packs.</strong> When You lock songs, the key that opens them is stored on Your own Cloudflare worker, never on the Company's. When someone unlocks a pack You sent, their phone sends the passcode, a random device ID and the name they set in the App (if Your pack asks for names) to Your worker, so You can see how many phones and who unlocked it. The Company never receives any of it.</p>
+<p><strong>Locked song packs.</strong> When You lock songs, the key that opens them is stored on Your own Cloudflare worker, never on the Company's. When someone unlocks a pack You sent, their phone sends the passcode, a random device ID and the name they set in the App (if Your pack asks for names) to Your worker, so You can see how many phones and who unlocked it. The Company never receives any of it. When You stop sharing a pack, its key is deleted from Your worker. When You then remove the pack from the App, the App asks Your worker to delete the pack's record, including the list of devices and names that unlocked it.</p>
 
 <p>Cloudflare's handling of Your information is governed by the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
