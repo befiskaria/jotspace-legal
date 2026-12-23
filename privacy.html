@@ -27,7 +27,7 @@
 
 <h1>Privacy Policy for JotSpace (iOS)</h1>
 
-<p><strong>Last updated:</strong> December 20, 2026</p>
+<p><strong>Last updated:</strong> December 23, 2026</p>
 
 <p>This Privacy Policy describes what happens to Your information when You use the JotSpace app for iPhone and iPad (the "App"), and tells You about Your privacy rights.</p>
 
@@ -137,6 +137,12 @@
 			<td>The name You type, a random member or device ID, the room code, Your answers in a quiz, Your responses in a form, Your reading progress in a group, the song and block You follow in Songbook, and, on the host, a per-room host key</td>
 			<td>To host or join a live room and show who is in it</td>
 			<td>Yes, to the host's own Cloudflare worker over a WebSocket while You are in the room. Visible to the host and, depending on the room, to other participants. Never to the Company.</td>
+		</tr>
+		<tr>
+			<td>Locked song pack details (optional)</td>
+			<td>When You lock songs: the key that opens the pack, a fingerprint of its passcode (never the passcode itself), and an owner key. When You unlock a pack someone sent You: the passcode You type, a random device ID, and the name You set in the App if the pack asks for names</td>
+			<td>To let only people with the passcode open the pack, and to show its owner how many phones and who unlocked it</td>
+			<td>Yes, to the pack owner's own Cloudflare worker, once per phone. Visible to the pack owner. Never to the Company.</td>
 		</tr>
 		<tr>
 			<td>Camera (optional, QR scan)</td>
@@ -293,6 +299,8 @@
 	<li><strong>What the App remembers.</strong> The App stores Your display name and member IDs in its settings so You do not retype them. Room keys that prove a seat or a host are in the Keychain. Session records on the host's worker are kept by the host's own Cloudflare account.</li>
 	<li><strong>Camera and QR codes.</strong> The camera is used only when You tap a QR scan button. It reads a QR code on Your Device; the camera feed is not recorded, stored, or sent anywhere. You can always enter the code or paste the link by hand.</li>
 </ul>
+
+<p><strong>Locked song packs.</strong> When You lock songs, the key that opens them is stored on Your own Cloudflare worker, never on the Company's. When someone unlocks a pack You sent, their phone sends the passcode, a random device ID and the name they set in the App (if Your pack asks for names) to Your worker, so You can see how many phones and who unlocked it. The Company never receives any of it.</p>
 
 <p>Cloudflare's handling of Your information is governed by the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
